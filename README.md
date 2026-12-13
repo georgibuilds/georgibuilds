@@ -15,6 +15,7 @@ Left to pursue smart contract security full-time.
 | BAttleChain Confidence Pools| July 2026 | CodeHawks | 1L |
 | Audit Comp Firelight | August 2026 | Immunefi | 1 H |
 | AERO | September 2026 | Sherlock | 2 M |
+| Revert | October 2026 | Cantina | 3 H, 8 M, 3L , 3 I |
 
 
 
