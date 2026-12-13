@@ -1,13 +1,23 @@
-# georgibuilds - Smart Contract Security Reviews
+# Hi, I'm georgibuilds 👋
 
-Mechanical and process engineer for 10+ years across two companies.
-Left to pursue smart contract security full-time. 
+**Smart contract security researcher**
 
-Skills: Solidity/EVM , AI harness 
+Full-time Web3 Security Researcher. I compete in public audit contests on Sherlock, Immunefi, Cantina, Code4rena and CodeHawks, with a focus on **DeFi protocols**. 
 
----
+Before that, ten years in manufacturing units across two companys:
 
-## Public Contests
+- **FoxLaser, 2016–2020.** CNC operator, then CAM programmer for 3D tube laser systems, then CAD drafting and production documentation in SolidWorks.
+- **Ewellix 2020–2026.** Shift leader on the main assembly line, process engineer for claims and prototypes, then back-office application engineer: prototype evaluation, technical documentation, support for sales units worldwide.
+
+## Highlights
+- **#2** on the Centrifuge audit (Sherlock, Dec 2026)
+- **2 Critical + 4 High** in the Plether audit (Immunefi, Nov 2026)
+- **3 High + 8 Medium** in Revert (Cantina, Oct 2026)
+
+## Toolbox
+Solidity · Foundry · Slither  · AI harnesses 
+
+## Contest record
 
 | Protocol | Date | Platform | Findings | Leaderboard |
 |----------|------|----------|----------|-------------|
@@ -27,10 +37,6 @@ Skills: Solidity/EVM , AI harness
 |------|------|--------|-----|-------------------|
 | #86 | 13 | 7 | 3 | 23 |
 
----
-
 ## Contact
-
-Available for feedback and collaboration.
 
 [![X (Twitter)](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/georgi91757)
