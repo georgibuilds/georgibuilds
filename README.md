@@ -4,7 +4,7 @@
 
 Full-time Web3 Security Researcher. I compete in public audit contests on Sherlock, Immunefi, Cantina, Code4rena and CodeHawks, with a focus on **DeFi protocols**. 
 
-Before that, ten years in manufacturing units across two companys:
+Before that, ten years in manufacturing factories across two companys:
 
 - **FoxLaser, 2016–2020.** CNC operator, then CAM programmer for 3D tube laser systems, then CAD drafting and production documentation in SolidWorks.
 - **Ewellix 2020–2026.** Shift leader on the main assembly line, process engineer for claims and prototypes, then back-office application engineer: prototype evaluation, technical documentation, support for sales units worldwide.
