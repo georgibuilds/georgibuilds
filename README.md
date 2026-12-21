@@ -30,7 +30,7 @@ Solidity · Foundry · Slither  · AI harnesses
 | Revert | October 2026 | Cantina | 3 H, 8 M, 3 L, 3 I | |
 | Plether | November 2026 | Immunefi | 2 C, 4 H, 3 L | |
 | Centrifuge | December 2026 | Sherlock | 3 M, 2 L | #2 |
-
+| Onlend | December 2026 | Sherlock | 1H, 3M | #8 |
 ## CodeHawks First Flights
 
 | Rank | High | Medium | Low | Valid Submissions |
