@@ -14,6 +14,8 @@ Before that, ten years in manufacturing factories across two companys:
 - **2 Critical + 4 High** in the Plether audit (Immunefi, Nov 2026)
 - **3 High + 8 Medium** in Revert (Cantina, Oct 2026)
 
+## Focus areas: Solidity/EVM | Lending | Vaults 
+
 ## Toolbox
 Solidity · Foundry · Slither  · AI harnesses 
 
