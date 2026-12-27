@@ -32,7 +32,7 @@ Solidity · Foundry · Slither  · AI harnesses
 | Centrifuge | December 2026 | Sherlock | 3 M, 2 L | #2 |
 | Onlend | December 2026 | Sherlock | 1H, 3M | #8 |
 
-Total enrings: $325.29 
+## Total enrings: $325.29 
 
 
 ## CodeHawks First Flights
